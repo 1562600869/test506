@@ -1,0 +1,8 @@
+Let's test don't won't can't shouldn't wouldn't couldn't
+Test embedded-punctuation: hello-world, hello/world, hello.world, hello,world
+Test quotes: "hello world" 'hello world'
+Test parentheses: (hello) [hello] {hello} <hello>
+Test numbers: test123 123test hello123world
+Test mixed: don't-stop-believing, rock'n'roll, o'clock
+Let's see if let's and lets are counted separately as they should be
+Don't forget to test DON'T and don't case insensitivity

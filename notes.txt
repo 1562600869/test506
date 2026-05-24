@@ -1,0 +1,6 @@
+Notes about Go programming:
+- Go has built-in concurrency
+- Go compiles to native code
+- Go has a powerful standard library
+- Go is simple and easy to learn
+This line is here just to make it a bit longer than other lines for testing the longest line feature in directory mode.

@@ -1,0 +1,13 @@
+The quick brown fox jumps over the lazy dog. This is a test sentence.
+Go is a statically typed, compiled programming language designed at Google.
+It is syntactically similar to C, but with memory safety, garbage collection, structural typing, and CSP-style concurrency.
+The language is often referred to as Golang because of its former domain name, golang.org, but its proper name is Go.
+Go is used for building fast, reliable, and efficient software.
+This is another test sentence to test the word frequency feature.
+The the the the the, to test frequency counting of the most common word.
+Hello world! Hello everyone. Welcome to the Go programming world.
+Let's test punctuation removal: test, test. test! test? "test" 'test' (test) [test] {test}
+Short line.
+This is a much longer line that should be the longest one in this file, let's see how many characters it has and whether it will be detected as the longest line correctly.
+Another line with some numbers: 123 456 789 test123 test456
+Go go go! Let's go with Go programming.
